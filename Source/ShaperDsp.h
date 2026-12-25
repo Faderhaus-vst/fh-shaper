@@ -4,7 +4,7 @@
 
 /** Kennlinie aus 5 Punkten (der erste bei x = -1, der letzte bei x = +1), glatt verbunden (kubisch, Hermite).
     Eingänge außerhalb von -1..1 werden auf die Endpunkte begrenzt (vorher legt der Loop-Modus fest, wie sie
-    in den Bereich kommen: halten, wiederholen oder spiegeln). Standard: die Diagonale (unverändert, wie kHs). */
+    in den Bereich kommen: halten, wiederholen oder spiegeln). Standard: die Diagonale (unverändert, wie die Referenz). */
 struct ShaperCurve
 {
     static constexpr int numNodes = 5;

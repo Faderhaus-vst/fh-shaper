@@ -70,7 +70,7 @@ int main()
         r.check (near (vc, -1.0f, 1.0e-4f), "Eingang -3 wird auf den Endpunkt -1 begrenzt: " + fmt (vc, 4));
     }
 
-    // Standardwerte: 1 kHz bei -18 dBFS bleibt gleich laut (kHs -0,2 dB; vorher +4 dB)
+    // Standardwerte: 1 kHz bei -18 dBFS bleibt gleich laut (Referenz -0,2 dB; vorher +4 dB)
     {
         auto x = sine (1000.0, 1.0, sr, juce::Decibels::decibelsToGain (-18.0f));
         make()->process (x, ShaperDsp::Settings {});
